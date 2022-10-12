@@ -1,5 +1,5 @@
-How to submit disbursement requests for the readiness grants
+# How to submit disbursement requests for the readiness grants
 ***
 
-https://www.youtube.com/watch?v=wk4ftn4PArg&ab_channel=BiggieSmalls
-[Video link](https://www.youtube.com/watch?v=wk4ftn4PArg&ab_channel=BiggieSmalls)
+[![Biggie Smalls video](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=wk4ftn4PArg&ab_channel=BiggieSmalls "Biggie Smalls")
+### Click the video thumbnail to watch the tutorial.
