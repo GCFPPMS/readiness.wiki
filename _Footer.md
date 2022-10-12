@@ -1,1 +1,1 @@
-what is footer?
+Footer placeholder
